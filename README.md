@@ -145,5 +145,3 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 GitHub: [@shreya-192](https://github.com/shreya-192)
 
 ---
-
-Made with ❤️ using Flutter

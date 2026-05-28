@@ -1,17 +1,30 @@
 # bookhiv
+1. Project Description
+A Flutter-based Library Management System for managing book inventory, user authentication, book issuing/returns, and tracking fines.
 
-A new Flutter project.
+2. Key Features
+User Login & Sign Up
+Book Scanning & Management
+Student & Admin Dashboards
+Issue/Return Books
+Fine Tracking
+Search & Profile Management
 
-## Getting Started
+4. Tech Stack
+Framework: Flutter
+Language: Dart
+Platforms: Android, iOS, Web, Windows, Linux
 
-This project is a starting point for a Flutter application.
+5. Quick Start
+git clone https://github.com/shreya-192/BookHive.git
+cd bookhiv
+flutter pub get
+flutter run
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+6. Project Structure
+lib/
+├── screens/        # All UI screens
+├── services/       # Business logic
+├── widgets/        # Reusable components
+├── utils/          # Helper functions & colors
+└── main.dart       # Entry point
